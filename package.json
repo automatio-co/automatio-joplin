@@ -9,7 +9,7 @@
   "scripts": {
     "dist": "webpack --env joplin-plugin-config=buildMain && webpack --env joplin-plugin-config=buildExtraScripts && webpack --env joplin-plugin-config=createArchive",
     "prepare": "npm run dist",
-    "test": "tsc --outDir dist-test --module commonjs --target es2020 --lib es2022,dom src/core.ts && node --test test/",
+    "test": "tsc --outDir dist-test --module commonjs --target es2020 --lib es2022,dom src/core.ts && node --test test/*.js",
     "updateVersion": "webpack --env joplin-plugin-config=updateVersion"
   },
   "license": "MIT",
