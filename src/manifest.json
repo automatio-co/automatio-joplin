@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "ai.automatio.joplin",
 	"app_min_version": "3.2",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"name": "Automatio",
 	"description": "Research a question into your note with sources, save web pages as Markdown, and give selected text to an AI agent with instructions in plain words.",
 	"author": "Automatio",

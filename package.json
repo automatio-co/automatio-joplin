@@ -1,6 +1,6 @@
 {
   "name": "joplin-plugin-automatio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Research a question into your Joplin note with sources, save web pages as Markdown, and give selected text to an AI agent.",
   "homepage": "https://automatio.ai",
   "repository": { "type": "git", "url": "git+https://github.com/automatio-co/automatio-joplin.git" },
